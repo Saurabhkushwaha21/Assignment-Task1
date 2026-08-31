@@ -1,0 +1,86 @@
+{
+  "scoreboard": {
+    "roi": {
+      "x1": 40,
+      "y1": 28,
+      "x2": 1880,
+      "y2": 700
+    },
+    "visibility": {
+      "enabled": false,
+      "template_path": "data/templates/scoreboard_template.png",
+      "threshold": 0.70
+    }
+  },
+
+  "ocr": {
+    "text": {
+      "preprocessing_method": "clahe",
+      "confidence_threshold": 0.50,
+      "allowlist": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 "
+    },
+
+    "numeric": {
+      "preprocessing_method": "clahe_otsu",
+      "confidence_threshold": 0.60,
+      "allowlist": "0123456789"
+    },
+
+    "symbol": {
+      "preprocessing_method": "adaptive_morph",
+      "confidence_threshold": 0.50,
+      "allowlist": "Xx/-*"
+    }
+  },
+
+  "cells": {
+    "player_name": {
+      "region": [0, 32, 390, 92],
+      "preprocessing_method": "clahe"
+    },
+
+    "player_initials": {
+      "region": [410, 32, 480, 92],
+      "preprocessing_method": "clahe"
+    },
+
+    "frames": [
+      {
+        "frame": 1,
+        "cells": [
+          {
+            "name": "roll_1",
+            "type": "symbol",
+            "region": [580, 152, 650, 232],
+            "preprocessing_method": "adaptive_morph"
+          },
+          {
+            "name": "roll_2",
+            "type": "symbol",
+            "region": [660, 152, 730, 232],
+            "preprocessing_method": "adaptive_morph"
+          },
+          {
+            "name": "score",
+            "type": "numeric",
+            "region": [1120, 152, 1200, 232],
+            "preprocessing_method": "clahe_otsu"
+          }
+        ]
+      }
+    ],
+
+    "cumulative_scores": [
+      {
+        "name": "player_1_cumulative",
+        "region": [1210, 152, 1295, 232],
+        "preprocessing_method": "clahe_otsu"
+      }
+    ],
+
+    "total": {
+      "region": [1610, 112, 1715, 192],
+      "preprocessing_method": "clahe_otsu"
+    }
+  }
+}

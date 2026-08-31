@@ -1,0 +1,16 @@
+# Core CV / numerics
+opencv-python>=4.9,<5
+numpy>=2.2,<3
+
+# Image handling
+Pillow>=10.0,<11
+
+# OCR backend (default). Swap for easyocr if preferred:
+#   easyocr>=1.7,<2
+pytesseract>=0.3.10,<1
+
+# Progress bars for long video processing runs
+tqdm>=4.66,<5
+
+# Testing
+pytest>=8.0,<9
